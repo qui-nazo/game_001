@@ -2,6 +2,14 @@
 
 ブラウザで遊べるスイカゲームの実装です！
 
+## 🌐 オンラインでプレイ
+
+このゲームはGitHub Pagesで公開されています！
+
+**🎮 今すぐプレイ: `https://qui-nazo.github.io/game_001/`**
+
+（GitHub Pagesの設定後、上記URLでアクセス可能になります）
+
 ## 🎮 ゲームの遊び方
 
 1. **ゲーム開始ボタン**をクリックしてゲームをスタート
@@ -61,11 +69,27 @@ cd game_001
 
 ```
 game_001/
-├── index.html      # メインHTML
-├── style.css       # スタイルシート
-├── game.js         # ゲームロジック
-└── README.md       # このファイル
+├── .github/
+│   └── workflows/
+│       └── deploy.yml  # GitHub Pages自動デプロイ
+├── index.html          # メインHTML
+├── style.css           # スタイルシート
+├── game.js             # ゲームロジック
+└── README.md           # このファイル
 ```
+
+## 🚀 デプロイメント
+
+このプロジェクトはGitHub Actionsで自動的にGitHub Pagesにデプロイされます。
+
+### GitHub Pagesの有効化手順
+
+1. GitHubリポジトリの **Settings** タブを開く
+2. 左メニューから **Pages** を選択
+3. **Source** で「GitHub Actions」を選択
+4. ブランチにプッシュすると自動的にデプロイが開始されます
+
+デプロイが完了すると、`https://qui-nazo.github.io/game_001/` でゲームが公開されます！
 
 ## 🎯 ゲームのコツ
 
